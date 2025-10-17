@@ -1,0 +1,17 @@
+[
+  {
+    "matchType": "equals",
+    "from": "https://www.facebook.com/",
+    "to": "https://www.facebook.com/?filter=all&sk=h_chr"
+  },
+   {
+    "matchType": "equals",
+    "from": "https://www.instagram.com/",
+    "to": "https://www.instagram.com/?variant=following"
+  },
+  {
+    "matchType": "equals",
+    "from": "https://www.youtube.com/",
+    "to": "https://www.youtube.com/feed/subscriptions"
+  }
+]
