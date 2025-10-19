@@ -1,6 +1,12 @@
-## Custom Redirector
+## Feed Redirector
 
-This WebExtension for Firefox intercepts outgoing requests and redirects them based on a simple ruleset. It ships with sample data so you can load the project immediately and then tailor the mappings to your needs.
+This WebExtension for Firefox intercepts outgoing requests and redirects them based on a simple ruleset. The rules are oriented to redirect "Algorithmic feeds" to Social Networks to the "Subsription feed" of those sites.
+
+3 sites currently redirected:
+
+Youtube
+Facebook 
+Instagram
 
 ### Rule Format
 
